@@ -1,7 +1,5 @@
 %%CLIENT%%bin/luanti
-%%SERVER%%bin/luantiserver
 etc/minetest.conf.example
-%%SERVER%%etc/rc.d/luanti
 %%CLIENT%%share/applications/org.luanti.luanti.desktop
 %%DOCS%%%%DOCSDIR%%/README.md
 %%DOCS%%%%DOCSDIR%%/client_lua_api.md
@@ -897,6 +895,7 @@ etc/minetest.conf.example
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/tiled/textures/tiled_tiled.png
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/tiled/textures/tiled_tiled_node.png
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/async_env.lua
+%%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/bustitute.lua
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/color.lua
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/content_ids.lua
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/crafting.lua
@@ -910,12 +909,14 @@ etc/minetest.conf.example
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/itemstack_equals.lua
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/load_time.lua
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/locale/unittests.pl.tr
+%%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/matrix4.lua
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/metadata.lua
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/misc.lua
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/mod.conf
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/on_shutdown.lua
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/player.lua
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/raycast.lua
+%%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/rotation.lua
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/textures/default_dirt.png
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/textures/unittests_callback.png
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/unittests/textures/unittests_coal_lump.png
