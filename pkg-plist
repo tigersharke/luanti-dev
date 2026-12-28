@@ -433,6 +433,7 @@ etc/minetest.conf.example
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/give_initial_stuff/mod.conf
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/gltf/LICENSE.md
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/gltf/init.lua
+%%DEVTEST%%%%DATADIR%%/games/devtest/mods/gltf/invalid/cyclic.gltf
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/gltf/invalid/empty.gltf
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/gltf/invalid/invalid_bufferview_bounds.gltf
 %%DEVTEST%%%%DATADIR%%/games/devtest/mods/gltf/invalid/json_missing_brace.gltf
